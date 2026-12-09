@@ -12,7 +12,8 @@ O programa mostra opções numeradas. Escolha uma área e depois a ação deseja
 Quando necessário, ele pedirá os dados, como UC, tipo e nome.
 
 Para gerar dados fictícios e carregar uma demonstração pelo menu, execute:
-./gerador 1000 100 | ./central
+./gerador 1000 100 > dados.txt
+./central dados.txt
 
 ESTRUTURAS USADAS
 
